@@ -6,7 +6,8 @@ A MATLAB-based brain tumour detection system that uses classical digital image p
 
 This project implements a digital image processing pipeline for analysing brain MRI scans. The system performs image preprocessing, noise reduction, threshold-based segmentation, morphological processing, and connected component analysis to detect tumour regions. The detected region is highlighted using a bounding box, and the tumour area along with the affected area percentage is calculated.
 
-Developed as a B.Tech Mini Project in Electronics and Communication Engineering.
+Developed as a B.Tech Mini Project in Electronics and Communication Engineering. <br>
+#ACADEMIC_PROJECT
 
 ## Features
 
