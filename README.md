@@ -130,6 +130,8 @@ The system displays:
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+
+---
 
 **Developed by [Harshwardhan Sinha](https://github.com/hwsinha)**
