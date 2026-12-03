@@ -66,6 +66,17 @@ Tumour Detection
 Area Estimation & Visualization
 ```
 
+## Documentation
+
+Detailed project documentation:
+
+| Document | Description |
+|---|---|
+| [Methodology](docs/methodology.md) | Detailed explanation of image processing techniques |
+| [Workflow](docs/workflow.md) | Visual representation of the MATLAB detection pipeline |
+| [Dataset](dataset/README.md) | Dataset information and source |
+
+
 ## Project Structure
 
 ```
